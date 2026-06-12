@@ -1,4 +1,4 @@
-# People4People 🎥🚀
+# People4People 
 
 An AI-powered YouTube Shorts automation pipeline that generates motivational content, converts it into speech, creates short-form videos, generates metadata, and uploads them automatically to YouTube.
 
